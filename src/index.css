@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-sans;
+  background: radial-gradient(circle at top, #ffffff 0, #e0e2ee 50%, #3d6d79 140%);
+  color: #3d6d79;
+}
+
+#root {
+  @apply min-h-screen flex justify-center px-4;
+}
